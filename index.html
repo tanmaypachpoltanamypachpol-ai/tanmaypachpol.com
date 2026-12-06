@@ -1,507 +1,170 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="3xn9MQztbCKW-jkKtRi_OiIQ8deC3INBm-6QAsfeHKk" />
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Tanmay Pachpol | Founder & Builder, AutoBiz Lab</title>
-  <meta name="description" content="Tanmay Pachpol is the Founder of AutoBiz Lab, building AI solutions for small businesses.">
-  <meta name="author" content="Tanmay Pachpol">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #0f172a;
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    /* NAVBAR */
-    nav {
-      padding: 22px 0;
-      border-bottom: 1px solid #e5e7eb;
-      background: rgba(255,255,255,0.95);
-    }
-
-    .nav-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: 800;
-      color: #2563eb;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 25px;
-    }
-
-    .nav-links a {
-      color: #475569;
-      font-size: 15px;
-    }
-
-    .nav-links a:hover {
-      color: #2563eb;
-    }
-
-    /* HERO */
-    .hero {
-      padding: 110px 0;
-      text-align: center;
-      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
-    }
-
-    .badge {
-      display: inline-block;
-      background: #dbeafe;
-      color: #2563eb;
-      padding: 7px 15px;
-      border-radius: 30px;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(42px, 8vw, 76px);
-      line-height: 1.05;
-      margin-bottom: 20px;
-      letter-spacing: -2px;
-    }
-
-    .hero h1 span {
-      color: #2563eb;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: auto;
-      color: #64748b;
-      font-size: 20px;
-    }
-
-    .buttons {
-      margin-top: 35px;
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      padding: 13px 23px;
-      border-radius: 10px;
-      font-weight: 700;
-      display: inline-block;
-    }
-
-    .primary {
-      background: #2563eb;
-      color: white;
-    }
-
-    .primary:hover {
-      background: #1d4ed8;
-    }
-
-    .secondary {
-      border: 1px solid #cbd5e1;
-      color: #0f172a;
-      background: white;
-    }
-
-    /* SECTIONS */
-    section {
-      padding: 80px 0;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 36px;
-      margin-bottom: 15px;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: #64748b;
-      max-width: 650px;
-      margin: 0 auto 45px;
-    }
-
-    /* ABOUT */
-    .about {
-      max-width: 750px;
-      margin: auto;
-      text-align: center;
-      color: #475569;
-      font-size: 18px;
-    }
-
-    /* AUTOBIZ */
-    .autobiz-card {
-      max-width: 850px;
-      margin: auto;
-      padding: 45px;
-      border-radius: 20px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-    }
-
-    .autobiz-card h3 {
-      font-size: 30px;
-      margin-bottom: 15px;
-    }
-
-    .autobiz-card p {
-      color: #475569;
-      margin-bottom: 25px;
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin: 25px 0;
-    }
-
-    .feature {
-      background: white;
-      padding: 15px;
-      border-radius: 10px;
-      border: 1px solid #dbeafe;
-    }
-
-    /* JOURNEY */
-    .timeline {
-      max-width: 700px;
-      margin: auto;
-    }
-
-    .timeline-item {
-      padding: 22px;
-      margin-bottom: 15px;
-      border-left: 4px solid #2563eb;
-      background: #f8fafc;
-      border-radius: 0 10px 10px 0;
-    }
-
-    .timeline-item strong {
-      color: #2563eb;
-    }
-
-    /* FOCUS */
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-    }
-
-    .focus-card {
-      padding: 25px 15px;
-      text-align: center;
-      background: #f8fafc;
-      border-radius: 12px;
-      font-weight: 700;
-    }
-
-    /* CONTACT */
-    .contact {
-      text-align: center;
-      background: #0f172a;
-      color: white;
-    }
-
-    .contact p {
-      color: #cbd5e1;
-      margin: 15px auto 25px;
-    }
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .social-links a {
-      color: white;
-      border: 1px solid #475569;
-      padding: 10px 18px;
-      border-radius: 8px;
-    }
-
-    .social-links a:hover {
-      background: #2563eb;
-      border-color: #2563eb;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #020617;
-      color: #94a3b8;
-      font-size: 14px;
-    }
-
-    /* MOBILE */
-    @media (max-width: 700px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero {
-        padding: 80px 0;
-      }
-
-      .hero p {
-        font-size: 17px;
-      }
-
-      section {
-        padding: 60px 0;
-      }
-
-      .features,
-      .focus-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .autobiz-card {
-        padding: 25px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="3xn9MQztbCKW-jkKtRi_OiIQ8deC3INBm-6QAsfeHKk">
+<meta name="theme-color" content="#f5f8ff">
+<title>Tanmay Pachpol | Student, Builder & Founder of AutoBiz Lab</title>
+<meta name="description" content="Tanmay Pachpol is a student and builder exploring AI, SaaS and product development while building AutoBiz Lab.">
+<meta name="author" content="Tanmay Pachpol">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Arial,sans-serif;color:#14213d;background:#f8faff;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.wrap{width:90%;max-width:1100px;margin:auto}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e4eaf5;z-index:5;padding:18px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:21px;font-weight:800}.logo span,h1 span{color:#2457e6}
+.links{display:flex;gap:20px}.links a{font-size:13px;color:#62708b;font-weight:bold}
+.hero{padding:85px 0;background:linear-gradient(130deg,#eaf1ff,#fff)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:45px;align-items:center}
+.badge{display:inline-block;padding:7px 13px;background:#dce8ff;color:#244cba;border-radius:25px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.1;letter-spacing:-2px;margin:20px 0}
+.intro{color:#62708b;font-size:18px;max-width:620px}
+.profile{width:250px;max-width:100%;margin:auto;padding:12px;background:white;border:1px solid #e4eaf5;border-radius:20px;box-shadow:0 15px 45px #18366c18}
+.profile img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.profile p{padding:10px;font-weight:bold}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:12px 18px;border-radius:9px;font-size:13px;font-weight:bold}
+.primary{background:#2457e6;color:white}.secondary{background:white;border:1px solid #ccd6e8}
+section{padding:72px 0}
+.kicker{color:#2457e6;font-size:11px;font-weight:bold;letter-spacing:2px}
+h2{font-size:36px;letter-spacing:-1px;margin:8px 0}
+.sub{color:#62708b;max-width:650px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:white;border:1px solid #e4eaf5;border-radius:15px;padding:24px}
+.card p{color:#62708b;font-size:14px}
+.autobiz{padding:30px;background:linear-gradient(130deg,#eaf1ff,#fff);border:1px solid #dce6fb;border-radius:18px}
+.label{display:inline-block;background:#dce8ff;color:#244cba;padding:5px 10px;border-radius:6px;font-size:11px;font-weight:bold}
+.autobiz h3{font-size:29px;margin:12px 0}
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}
+.feature{background:white;padding:13px;border:1px solid #e4eaf5;border-radius:9px;font-size:13px;font-weight:bold}
+.projects,.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.project,.step{background:white;padding:22px;border:1px solid #e4eaf5;border-radius:13px}
+.project h3,.step h3{margin:8px 0}
+.project p,.step p{font-size:13px;color:#62708b}
+.project a{display:inline-block;color:#2457e6;font-size:13px;font-weight:bold;margin-top:15px}
+.step{border-top:3px solid #2457e6}
+.contact{background:#101b36;color:white}
+.contact .sub{color:#c3cde0}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.socials a{border:1px solid #53617b;border-radius:8px;padding:10px 15px;font-size:13px}
+.socials a:hover{background:#2457e6}
+footer{background:#091226;color:#aab6ce;padding:20px 0;font-size:12px}
+@media(max-width:750px){
+.hero-grid{grid-template-columns:1fr}
+.profile{width:205px}
+.links{gap:10px}.links a{font-size:10px}
+.projects,.journey{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.hero{padding:60px 0}
+h2{font-size:30px}
+section{padding:55px 0}
+.grid{grid-template-columns:1fr}
+.features{grid-template-columns:1fr}
+.logo{font-size:16px}
+}
+</style>
 </head>
-
 <body>
-  
-  <!-- NAVIGATION -->
-  <nav>
-    <div class="container nav-content">
-      <div class="logo">Tanmay Pachpol</div>
+<nav><div class="wrap nav">
+<a class="logo" href="#home">Tanmay<span>.</span></a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#building">Building</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div></nav>
 
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#autobiz">AutoBiz</a>
-        <a href="#journey">Journey</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </nav>
+<header class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<span class="badge">STUDENT · BUILDER · FOUNDER</span>
+<h1>Hi, I'm<br><span>Tanmay Pachpol.</span></h1>
+<p class="intro">I'm a student and builder exploring AI, SaaS and product development. I enjoy turning ideas into practical products, learning from real problems and sharing my building journey.</p>
+<div class="buttons">
+<a class="btn primary" href="#building">Explore what I'm building</a>
+<a class="btn secondary" href="https://www.linkedin.com/in/tanmay-pachpol-9179a0389" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div>
+<div class="profile">
+<img src="tanmay-photo.jpg.png" alt="Tanmay Pachpol">
+<p>Tanmay Pachpol<br><small>Student · Builder · Founder of AutoBiz Lab</small></p>
+</div>
+</div></header>
 
-  <!-- HERO -->
-  <header class="hero">
-    <div class="container">
-<img src="tanmay-photo.jpg.png" alt="Tanmay Pachpol, Founder of AutoBiz" style="width:150px;height:150px;object-fit:cover;border-radius:50%;display:block;margin:0 auto 25px;">
-      <div class="badge">Student • Builder • AI & SaaS
-Building AutoBiz Lab</div>
+<main>
+<section id="about"><div class="wrap">
+<span class="kicker">ABOUT ME</span>
+<h2>Learning by building.</h2>
+<p class="sub">I'm interested in how technology can solve meaningful problems and how useful products are created from the ground up.</p>
+<div class="grid">
+<div class="card"><h3>My approach</h3><p>I enjoy exploring ideas, understanding user needs, building early versions and improving them through feedback.</p></div>
+<div class="card"><h3>What I'm learning</h3><p>AI, automation, software development, product thinking, business and entrepreneurship.</p></div>
+</div>
+</div></section>
 
-      <h1>
-        Hi, I'm <span>Tanmay Pachpol.</span>
-      </h1>
+<section id="building" style="background:white">
+<div class="wrap">
+<span class="kicker">CURRENT FOCUS</span>
+<h2>What I'm building</h2>
+<p class="sub">An early-stage product initiative focused on customer management.</p>
+<div class="autobiz">
+<span class="label">EARLY PRODUCT TESTING</span>
+<h3>AutoBiz Lab</h3>
+<p>AutoBiz Lab is an early-stage product initiative focused on building an AI-Powered Customer Management OS. Its first product, AutoBiz V1, aims to help businesses manage customer interactions in one place.</p>
+<div class="features">
+<div class="feature">✦ AI-generated customer replies</div>
+<div class="feature">✦ Customer information management</div>
+<div class="feature">✦ Conversation history</div>
+<div class="feature">✦ Follow-up management</div>
+<div class="feature">✦ Business profile setup</div>
+</div>
+<a class="btn primary" href="https://autobiz-saas-platfor-a94v.bolt.host" target="_blank" rel="noopener noreferrer">Explore AutoBiz V1 ↗</a>
+</div>
+</div>
+</section>
 
-      <p>
-        I’m a student and builder passionate about AI, SaaS, product development, and business. I’m currently building AutoBiz Lab, an AI + B2B SaaS project, while learning through building, testing, and solving real-world business problems.
-      </p>
+<section id="projects"><div class="wrap">
+<span class="kicker">PROJECTS</span>
+<h2>Ideas in progress.</h2>
+<p class="sub">Experiments that help me learn about software, user experience and solving problems.</p>
+<div class="projects">
+<div class="project"><h3>AutoBiz V1</h3><p>An early product for customer interactions and follow-up workflows.</p><a href="https://autobiz-saas-platfor-a94v.bolt.host" target="_blank" rel="noopener noreferrer">View product ↗</a></div>
+<div class="project"><h3>Day OS</h3><p>A personal time-management concept for planning and reviewing daily goals.</p><a href="https://dayos-personal-produ-eioq.bolt.host" target="_blank" rel="noopener noreferrer">View prototype ↗</a></div>
+<div class="project"><h3>MindOS</h3><p>An early interface concept for clarifying goals and breaking them into steps.</p><a href="https://mindos-ui-prototype-m50l.bolt.host" target="_blank" rel="noopener noreferrer">View prototype ↗</a></div>
+</div>
+</div></section>
 
-      <div class="buttons">
-        <a class="btn primary"
-           href="https://autobiz-saas-platfor-a94v.bolt.host"
-           target="_blank">
-          Explore AutoBiz Lab →
-        </a>
-        <a class="btn secondary"
-   href="https://www.linkedin.com/in/tanmay-pachpol-9179a0389"
-   target="_blank">
-  LinkedIn
-        </a>
-      </div>
+<section id="journey" style="background:white"><div class="wrap">
+<span class="kicker">MY JOURNEY</span>
+<h2>Progress over perfection.</h2>
+<p class="sub">My current approach to learning and building.</p>
+<div class="journey">
+<div class="step"><h3>01 · Understand</h3><p>Listen to people, ask questions and understand real problems.</p></div>
+<div class="step"><h3>02 · Build</h3><p>Create simple products, test ideas and learn the fundamentals.</p></div>
+<div class="step"><h3>03 · Improve</h3><p>Review feedback, identify gaps and improve the experience.</p></div>
+</div>
+</div></section>
+</main>
 
-    </div>
-  </header>
+<section class="contact" id="contact"><div class="wrap">
+<span class="kicker">GET IN TOUCH</span>
+<h2>Let's connect.</h2>
+<p class="sub">Interested in AI, SaaS, product building or entrepreneurship? Find me online.</p>
+<div class="socials">
+<a href="https://www.linkedin.com/in/tanmay-pachpol-9179a0389" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="https://x.com/TPachpol1159" target="_blank" rel="noopener noreferrer">X ↗</a>
+<a href="https://youtube.com/@autobizlab123" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+<a href="https://www.instagram.com/tanmaypachpol/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+<a href="mailto:tanmaypachpollt30@gmail.com">Email ↗</a>
+</div>
+</div></section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-
-      <h2 class="section-title">About Me</h2>
-
-      <p class="section-subtitle">
-        Building, learning and solving real business problems.
-      </p>
-
-      <div class="about">
-        <p>
-          I’m Tanmay Pachpol, a student and builder passionate about AI, SaaS, product development, and business. I enjoy learning by turning ideas into practical projects and understanding how technology can solve real-world problems
-        </p>
-
-        <br>
-
-        <p>
-          I'm currently focused on product development, AI,
-          automation, sales, marketing and entrepreneurship while
-          building AutoBiz Lab from the ground up.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- AUTOBIZ -->
-  <section id="autobiz">
-    <div class="container">
-
-      <h2 class="section-title">What I'm Building</h2>
-
-      <p class="section-subtitle">
-        Turning a real small-business problem into a product.
-      </p>
-
-      <div class="autobiz-card">
-
-        <h3></h3> AutoBiz Lab</h3>
-
-        <p>
-          Building AI employees for customer management.
-Exploring AI-powered customer interactions, automation, and better business workflows. 
-        </p>
-
-        <div class="features">
-          <div class="feature">⚡ Instant customer replies</div>
-          <div class="feature">🎯 Lead management</div>
-          <div class="feature">🔄 Automated follow-ups</div>
-          <div class="feature">📊 Business dashboard</div>
-        </div>
-
-        <a class="btn primary"
-           href="https://autobiz-saas-platfor-a94v.bolt.host"
-           target="_blank">
-          Visit AutoBiz Lab→
-        </a>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- JOURNEY -->
-  <section id="journey">
-    <div class="container">
-
-      <h2 class="section-title">My Journey</h2>
-
-      <p class="section-subtitle">
-        Building in public and continuously improving.
-      </p>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <strong>Building AutoBiz Lab</strong>
-          <p>Started building an AI-powered SaaS product for small businesses.</p>
-        </div>
-
-        <div class="timeline-item">
-          <strong>Building the MVP</strong>
-          <p>Creating and testing the first version of AutoBiz.</p>
-        </div>
-
-        <div class="timeline-item">
-          <strong>Customer Learning</strong>
-          <p>Understanding real problems faced by small businesses.</p>
-        </div>
-
-        <div class="timeline-item">
-          <strong>Building in Public</strong>
-          <p>Sharing the journey, lessons and progress online.</p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FOCUS -->
-  <section>
-    <div class="container">
-
-      <h2 class="section-title">What I Focus On</h2>
-
-      <p class="section-subtitle">
-        Areas I'm learning and building in.
-      </p>
-
-      <div class="focus-grid">
-        <div class="focus-card">AI & Automation</div>
-        <div class="focus-card">SaaS</div>
-        <div class="focus-card">Product Development</div>
-        <div class="focus-card">Entrepreneurship</div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="container">
-
-      <h2 class="section-title">Let's Connect</h2>
-
-      <p>
-        Interested in AI, SaaS, startups or small-business technology?
-        Let's connect.
-      </p>
-
-      <div class="social-links">
-
-        <a href="https://www.linkedin.com/in/tanmay-pachpol-9179a0389" target="_blank">LinkedIn</a>
-
-        <a href="https://x.com/TPachpol1159" target="_blank">X</a>
-        <a href="https://youtube.com/@autobizlab123" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://tanmaypachpoltanamypachpol-ai.github.io/autobizlab.github.io/"
-   target="_blank"
-   rel="noopener noreferrer">
-    AutoBiz Lab
-        </a>
-
-        <a href="mailto:tanmaypachpollt30@gmail.com">
-    Email
-        </a>
-
-      </div>
-
-    </div>
-  </section>
-
-  <footer>
-    © 2026 Tanmay Pachpol. All rights reserved.
-  </footer>
-
+<footer><div class="wrap">© 2026 Tanmay Pachpol. All rights reserved.</div></footer>
 </body>
-          </html>
+</html>
