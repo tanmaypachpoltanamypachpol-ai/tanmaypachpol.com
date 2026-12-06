@@ -1,1 +1,6 @@
 
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tanmaypachpoltanamypachpol-ai.github.io/tanmaypachpol.com/sitemap.xml
