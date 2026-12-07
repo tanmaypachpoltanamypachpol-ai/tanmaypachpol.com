@@ -1,5 +1,5 @@
 ---
-title: "My Journey of Building AutoBiz Lab: From Student to Founder"
+title: "My Journey to building AutoBiz Lab "
 date: 2026-12-07
 excerpt: >-
   My journey of exploring entrepreneurship, learning AI and building AutoBiz Lab
