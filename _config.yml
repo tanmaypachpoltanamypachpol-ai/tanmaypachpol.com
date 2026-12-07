@@ -1,0 +1,16 @@
+title: "Tanmay Pachpol"
+description: "Articles, ideas and experiences by Tanmay Pachpol."
+
+url: "https://tanmaypachpoltanamypachpol-ai.github.io"
+baseurl: "/tanmaypachpol.com"
+
+markdown: kramdown
+
+permalink: /:year/:month/:day/:title.html
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
