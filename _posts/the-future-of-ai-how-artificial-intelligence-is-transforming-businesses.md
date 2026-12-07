@@ -1,5 +1,5 @@
 ---
-title: "The Future of AI: How Artificial Intelligence Is Transforming Businesses"
+title: "The Future of AI: How Artificial Intelligence Is Transforming Businesse"
 date: 2026-12-07
 excerpt: >-
   Discover how artificial intelligence is changing the way businesses operate,
