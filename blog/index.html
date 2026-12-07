@@ -1,0 +1,32 @@
+
+---
+layout: default
+title: Blog
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Tanmay Pachpol</title>
+</head>
+<body>
+  <main style="max-width:900px;margin:40px auto;padding:20px;">
+    <a href="{{ '/' | relative_url }}">← Home</a>
+    <h1>Articles & Ideas</h1>
+    <p>My journey, learnings, ideas and experiences.</p>
+
+    {% for post in site.posts %}
+      <article style="padding:20px 0;border-bottom:1px solid #ddd;">
+        <p>{{ post.date | date: "%B %d, %Y" }}</p>
+        <h2>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h2>
+        <p>{{ post.excerpt }}</p>
+        <a href="{{ post.url | relative_url }}">Read article →</a>
+      </article>
+    {% endfor %}
+  </main>
+</body>
+</html>
